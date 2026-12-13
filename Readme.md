@@ -2,101 +2,115 @@
 
 # 📊 Máster en Big Data
 
-**Prácticas, ejercicios y código que voy desarrollando durante el máster, organizados módulo a módulo**
+### Universidad Europea de Madrid
+
+**Mi recorrido por el máster: prácticas, proyectos y código, módulo a módulo**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
-![Scala](https://img.shields.io/badge/Scala-DC322F?style=flat-square&logo=scala&logoColor=white)
 ![Hadoop](https://img.shields.io/badge/Hadoop-66CCFF?style=flat-square&logo=apachehadoop&logoColor=black)
+![Scala](https://img.shields.io/badge/Scala-DC322F?style=flat-square&logo=scala&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![Status](https://img.shields.io/badge/Estado-En%20curso-yellow?style=flat-square)
+![Estado](https://img.shields.io/badge/Estado-En%20curso-yellow?style=flat-square)
 
 </div>
 
 ---
 
-## 📌 Sobre este repositorio
+## 🎓 Sobre el máster
 
-Aquí voy subiendo **todo lo que hago durante el Máster en Big Data**: las prácticas entregadas de cada asignatura y el código que escribo por mi cuenta para aprender (notebooks de pruebas, ejercicios extra…).
+El **Máster en Big Data** de la Universidad Europea de Madrid cubre todo el ciclo de vida del dato: desde su **captura, limpieza y almacenamiento** hasta su **procesamiento distribuido**, su **despliegue en la nube** y su **explotación con Machine Learning y analítica de negocio**.
 
-> 💡 Es un repositorio vivo: se actualiza a medida que avanza el máster.
+Lo curso después de graduarme en **Ingeniería de la Ciberseguridad** y terminar el **Máster en Inteligencia Artificial**, para completar mi perfil con la parte de ingeniería de datos: trabajar con grandes volúmenes de información, en entornos distribuidos y en la nube.
+
+En este repositorio guardo **todo lo que hago durante el máster**: las prácticas entregadas de cada asignatura y el código que escribo por mi cuenta para aprender.
+
+> 💡 Repositorio vivo: se actualiza a medida que avanzo en el máster.
+
+---
+
+## 🧠 Qué estoy aprendiendo
+
+| Área | Competencias | Herramientas |
+|---|---|---|
+| **Preparación de datos** | Limpieza, tratamiento de nulos y *outliers*, EDA, visualización, preprocesado de texto | Pandas · NumPy · Matplotlib · Seaborn · NLTK |
+| **Bases de datos** | Bases de datos relacionales y NoSQL, BBDD distribuidas, teorema CAP | SQL · NoSQL |
+| **Procesamiento distribuido** | Diseño de clústeres, procesamiento masivo, programación funcional | Hadoop · HDFS · Spark · PySpark · Spark SQL · Scala |
+| **Cloud Computing** | Arquitecturas escalables, despliegue de servicios, seguridad y auditoría | AWS · Microsoft Azure |
+| **Negocio y gobierno del dato** | Gobierno y calidad del dato, linaje, MLOps, Business Analytics | Balanced Scorecard · CRM |
+| **Machine Learning** | Aprendizaje supervisado y no supervisado, evaluación de modelos, sesgos | Scikit-learn · TensorFlow |
 
 ---
 
 ## 🗂️ Módulos
 
-| Módulo | Temática | Estado |
-|---|---|---|
-| [**1 · Preprocesamiento de datos**](#-módulo-1--preprocesamiento-de-datos) | Pandas, limpieza, EDA y visualización | ✅ |
-| [**2 · Bases de datos de nueva generación**](#-módulo-2--bases-de-datos-de-nueva-generación) | Bases de datos relacionales y NoSQL | 🟨 |
-| [**3 · Sistemas distribuidos**](#-módulo-3--sistemas-distribuidos) | Hadoop, Scala y Apache Spark | ✅ |
-| [**6 · Machine Learning**](#-módulo-6--machine-learning) | Aprendizaje supervisado y no supervisado | ✅ |
+| # | Módulo | Prácticas | Estado |
+|---|---|---|---|
+| 1 | [Preprocesamiento de datos](#1--preprocesamiento-de-datos) | 3 + código propio | ✅ |
+| 2 | [Bases de datos de nueva generación](#2--bases-de-datos-de-nueva-generación) | 1 | 🟨 |
+| 3 | [Computación en sistemas distribuidos](#3--computación-en-sistemas-distribuidos) | 4 | ✅ |
+| 4 | [Cloud Computing](#4--cloud-computing) | 3 | ✅ |
+| 5 | [Modelos de servicio](#5--modelos-de-servicio) | 2 | ✅ |
+| 6 | [Machine Learning](#6--machine-learning) | 2 + código propio | ✅ |
 
 **Leyenda:** ✅ Completado · 🟨 En progreso · ⬜ Pendiente
 
 ---
 
-## 🧹 Módulo 1 · Preprocesamiento de datos
-
+### 1 · Preprocesamiento de datos
 📁 [`Módulo_1_Preprocesamiento_Datos/`](Módulo_1_Preprocesamiento_Datos)
-
-| Carpeta | Descripción |
-|---|---|
-| `practica_1/` | Limpieza y preparación del dataset **Census Income (Adult)** de UCI: valores nulos, tipos de variables y transformaciones con Pandas |
-| `practica_2/` | **Visualización y análisis exploratorio**: interpretación de gráficos (boxplots, distribuciones) y EDA con Matplotlib y Seaborn |
-| `practica_3/` | Preprocesado de texto sobre **IMDB 50K Movie Reviews**: limpieza, normalización, *stopwords* con NLTK y análisis de las reseñas |
-| `aprendizaje/` | Código propio: Series y DataFrames en Pandas, lectura de CSV y JSON, y ejercicios por niveles con el dataset del **Titanic** |
-
-**Tecnologías:** Python · Pandas · NumPy · Matplotlib · Seaborn · NLTK
-
----
-
-## 🗄️ Módulo 2 · Bases de datos de nueva generación
-
-📁 [`Módulo_2_BBDD_Nueva_Generacion/`](Módulo_2_BBDD_Nueva_Generacion)
-
-| Carpeta | Descripción |
-|---|---|
-| `P1_BBDD_Relacionales/` | Actividad sobre bases de datos relacionales (memoria en PDF) |
-
----
-
-## ⚡ Módulo 3 · Sistemas distribuidos
-
-📁 [`Módulo_3_Sistemas_Distribuidos/`](Módulo_3_Sistemas_Distribuidos)
-
-| Carpeta | Descripción |
-|---|---|
-| `P3_Diseno_Sistema_Distribuido/` | Diseño de la arquitectura de un **clúster Apache Hadoop** |
-| `P4_Scala/` | Programación en **Scala**: ejercicios de la práctica (factores primos, modelado de clases, colecciones) y ejercicios de aprendizaje propios |
-| `P5_Spark/` | Procesamiento de **tweets en JSON con PySpark** sobre HDFS: exploración de los datos, métricas y consultas con Spark SQL |
-| `P6_Spark_II/` | Análisis del dataset **NYC Yellow Taxi** (enero 2018) con PySpark sobre HDFS: limpieza, agregaciones y medición de tiempos de ejecución |
-
-**Tecnologías:** Apache Hadoop · HDFS · Scala · PySpark · Spark SQL
-
----
-
-## 🤖 Módulo 6 · Machine Learning
-
-📁 [`Módulo_6_Machine_Learning/`](Módulo_6_Machine_Learning)
-
-**Prácticas de la asignatura** (`Prácticas_asignatura/`)
 
 | Práctica | Descripción |
 |---|---|
-| `P1_Aprendizaje_No_Supervisado/` | **Segmentación de clientes** de una compañía financiera: búsqueda del número óptimo de clusters con métricas y gráficas, comparando varios algoritmos de clustering |
-| `P2_Aprendizaje_Supervisado/` | **Clasificación de spam** (dataset Spambase de UCI): preprocesado, comparación de regresión logística, Naive Bayes y Gradient Boosting, y análisis de sesgos |
+| `practica_1/` | Limpieza y preparación del dataset **Census Income (Adult)** de UCI |
+| `practica_2/` | **Visualización y análisis exploratorio** de datos |
+| `practica_3/` | Preprocesado de texto sobre **IMDB 50K Movie Reviews** para análisis de sentimiento |
+| `aprendizaje/` | *Código propio*: Series y DataFrames en Pandas y ejercicios por niveles con el dataset del **Titanic** |
 
-**Código de aprendizaje** (`Codigo_aprendizaje/`)
+### 2 · Bases de datos de nueva generación
+📁 [`Módulo_2_BBDD_Nueva_Generacion/`](Módulo_2_BBDD_Nueva_Generacion)
 
-| Notebook | Descripción |
+| Práctica | Descripción |
 |---|---|
-| `generacion_puntos.ipynb` | Generación de datos sintéticos con distintas formas para probar algoritmos |
-| `main1.ipynb` | K-Means, clustering jerárquico, DBSCAN y GMM sobre nubes de puntos |
-| `iris_no_supervisado.ipynb` | Pipeline no supervisado completo sobre **Iris**: limpieza y *outliers*, selección de características (PCA, KPCA, SelectKBest), clustering y métricas (Silhouette, ARI) |
+| `P1_BBDD_Relacionales/` | Introducción a las **bases de datos distribuidas** y el **teorema CAP**: modelos relacionales frente a NoSQL de agregados |
 
-**Tecnologías:** Python · Scikit-learn · TensorFlow · Pandas · Seaborn
+### 3 · Computación en sistemas distribuidos
+📁 [`Módulo_3_Sistemas_Distribuidos/`](Módulo_3_Sistemas_Distribuidos)
+
+| Práctica | Descripción |
+|---|---|
+| `P3_Diseno_Sistema_Distribuido/` | Diseño de una arquitectura de procesamiento masivo con **Apache Hadoop**, incluido el hardware necesario |
+| `P4_Scala/` | Programación funcional en **Scala**: factores primos, modelado de clases y colecciones |
+| `P5_Spark/` | Análisis de **tweets en JSON con PySpark** sobre HDFS: métricas y consultas con Spark SQL |
+| `P6_Spark_II/` | Procesamiento del dataset **NYC Yellow Taxi** con PySpark sobre HDFS: limpieza, agregaciones y tiempos de ejecución |
+
+### 4 · Cloud Computing
+📁 [`Módulo_4_Cloud_Computing/`](Módulo_4_Cloud_Computing)
+
+| Práctica | Descripción |
+|---|---|
+| `P1_Diseno_AWS_Arquitectura/` | **Arquitectura en AWS de tres capas** para una tienda online que escala en picos como el Black Friday: VPC con subredes públicas y privadas, balanceo de carga, EC2 y base de datos |
+| `P2_Azure/` | **Despliegue de servicios en Microsoft Azure**: máquinas virtuales, almacenamiento compartido, web estática en almacenamiento de objetos y gestión por línea de comandos |
+| `P3_Auditoria/` | **Auditoría de seguridad** de una red de máquinas virtuales (servidor web, base de datos y cliente): vulnerabilidades, criticidad y plan de mitigación *(en equipo)* |
+
+### 5 · Modelos de servicio
+📁 [`Módulo_5_Modelos_Servicios/`](Módulo_5_Modelos_Servicios)
+
+| Práctica | Descripción |
+|---|---|
+| `P1_Caso_Uber/` | **Marco de gobierno del dato** en un entorno corporativo: linaje técnico y calidad de los datos *(en equipo)* |
+| `P2_MBA/` | **Aurora Credit Scoring**: modelo de riesgo financiero con Business Analytics, MLOps y un CRM con Balanced Scorecard *(en equipo)* |
+
+### 6 · Machine Learning
+📁 [`Módulo_6_Machine_Learning/`](Módulo_6_Machine_Learning)
+
+| Práctica | Descripción |
+|---|---|
+| `Prácticas_asignatura/P1_Aprendizaje_No_Supervisado/` | **Segmentación de clientes** de una compañía financiera: elección del número de clusters con métricas y comparación de algoritmos |
+| `Prácticas_asignatura/P2_Aprendizaje_Supervisado/` | **Detección de spam**: regresión logística, Naive Bayes y Gradient Boosting, con análisis de sesgos |
+| `Codigo_aprendizaje/` | *Código propio*: K-Means, clustering jerárquico, DBSCAN y GMM sobre datos sintéticos e Iris, con PCA, KPCA y métricas (Silhouette, ARI) |
 
 ---
 
@@ -113,6 +127,12 @@ jupyter notebook
 
 ---
 
-## 📄 Licencia
+## 🔗 Otros repositorios
 
-Este proyecto está bajo la licencia [MIT](LICENSE).
+- 🤖 [**Máster en Inteligencia Artificial**](https://github.com/joseluis0605/master-ia) · [TFM: traductor de voz](https://github.com/joseluis0605/master-ia-tfm-traductor-voz)
+- ⚡ [**Curso de PySpark**](https://github.com/joseluis0605/curso-pyspark), que hago por mi cuenta
+- 🧪 [**ML Entrenamientos**](https://github.com/joseluis0605/ml-entrenamientos): mis entrenamientos de modelos sobre distintos datasets
+
+---
+
+📄 Licencia [MIT](LICENSE) · 💼 [LinkedIn](https://www.linkedin.com/in/joseluismezquita)
