@@ -1,0 +1,7 @@
+Ejercicio 4: Sistema de Notificaciones (Traits y Clases)
+Vamos a diseñar un sistema que envía alertas.
+Crea un trait llamado Notificador que tenga un método abstracto: def enviarMensaje(mensaje: String): Unit.
+Crea una clase llamada NotificadorEmail que extienda de Notificador y reciba en su constructor 
+una variable inmutable val direccionEmail: String. Su implementación de enviarMensaje debe imprimir en 
+consola: "Enviando email a [direccionEmail]: [mensaje]".
+Instancia tu clase con un correo inventado y prueba a enviar un mensaje.

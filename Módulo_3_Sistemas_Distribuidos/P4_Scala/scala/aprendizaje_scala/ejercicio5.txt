@@ -1,0 +1,7 @@
+Ejercicio 5: El Analizador de Números (Vectores y Agregación)
+Crea un Vector de números enteros del 1 al 10.
+Usa un método de colecciones para partir la colección en dos: una con los números pares y otra con los
+impares (pista: usa .partition).
+Obtén la suma total del vector de números pares utilizando el método de agregación adecuado.
+💡 Tómate tu tiempo. Abre un editor (como IntelliJ, VS Code con Metals, o un bloc de notas) e intenta escribir
+el código antes de bajar a ver las soluciones. ¡Equivocarse es parte del aprendizaje!

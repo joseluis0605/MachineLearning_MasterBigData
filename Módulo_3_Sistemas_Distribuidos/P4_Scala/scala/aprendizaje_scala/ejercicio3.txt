@@ -1,0 +1,7 @@
+Ejercicio 3: El Gestor de Biblioteca (Case Classes y Pattern Matching)
+Imagina que estás modelando una biblioteca digital.
+Crea una case class llamada Libro con las propiedades: titulo (String), autor (String) y paginas (Int).
+Escribe una función llamada clasificarLibro que reciba un objeto Libro y devuelva un mensaje de texto utilizando Pattern Matching:
+Si el libro tiene menos de 100 páginas, debe devolver: "El libro '[titulo]' es un artículo corto."
+Si el autor es "Gabriel García Márquez", debe devolver: "¡Un clásico del realismo mágico de Gabo!"
+Para cualquier otro caso, debe devolver: "El libro '[titulo]' de [autor] tiene [paginas] páginas."

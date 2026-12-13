@@ -1,0 +1,38 @@
+🛒 El Gran Reto: El Sistema de Carrito de Compras Inteligente
+Vas a crear un programa en el paquete ejercicio_tienda que simule la compra de un usuario, calcule impuestos, aplique descuentos dinámicos y genere una factura formateada.
+Estructura de Datos (Case Classes)
+Articulo: Debe tener id (Int), nombre (String), precio (Double) y categoria (String - por ejemplo: "Electronica", "Libros", "Ropa").
+ItemCarrito: Representa un artículo y su cantidad. Debe tener articulo (Articulo) y cantidad (Int).
+
+Comportamientos (Traits y Clases)
+Crea el trait Promocion:
+Debe declarar un método: def aplicarDescuento(items: List[ItemCarrito]): Double. (Devuelve el dinero total que se va a restar de la compra).
+Crea la clase DescuentoPorCategoria que extienda Promocion:
+Debe recibir en su constructor la categoria (String) y el porcentaje de descuento (Double, por ejemplo 0.15 para el 15%).
+Lógica: Debe buscar todos los artículos en el carrito que pertenezcan a esa categoría, calcular su subtotal y aplicarles el porcentaje de descuento.
+Crea la clase PromoTresPorDos que extienda Promocion:
+Debe recibir en su constructor el idArticulo (Int) al que se aplica.
+Lógica: Por cada 3 unidades de ese artículo específico en el carrito, el usuario solo paga 2 (es decir, descuenta el precio de 1 artículo por cada grupo de 3).
+
+El Motor del Carrito (Clase Principal)
+Crea una clase llamada Carrito que contenga:
+Una variable mutable interna para almacenar la lista de productos: private var listaItems = List[ItemCarrito]().
+Método def agregar(articulo: Articulo, cantidad: Int): Unit: Añade el artículo. Si el artículo ya existía en el carrito, debe sumar la cantidad en lugar de duplicar el elemento.
+Método def calcularTotal(promociones: List[Promocion]): Unit:
+Calcula el subtotal bruto (suma de todos los precio * cantidad).
+Calcula el descuento total sumando lo que devuelva cada promoción en la lista.
+Calcula un IVA del 16% sobre el total final (subtotal - descuentos).
+Imprime por pantalla un recibo detallado y muy ordenado (puedes usar un formato de tabla en texto).
+
+🎮 El Flujo Interactuable (@main)
+Tu método @main debe simular una pequeña base de datos de artículos disponibles. Al ejecutarse, debe:
+Mostrar al usuario el catálogo de productos disponibles en la tienda.
+Pedirle mediante readLine que introduzca el ID del artículo que quiere comprar y la cantidad.
+Preguntar si quiere "añadir otro producto" o "finalizar compra".
+Al finalizar, debe procesar el carrito utilizando un listado de promociones activas (por ejemplo: un 3x2 en un artículo específico y un 10% en libros) y mostrar la factura final en consola.
+💡 Pistas para resolverlo:
+Para actualizar el carrito (agregar): Puedes usar un .find sobre tu listaItems. Si lo encuentra, recreas la lista modificando ese elemento; si no, simplemente concatenas (::) el nuevo ItemCarrito.
+Para el 3x2: Si la cantidad de un artículo es N, el número de productos gratis es la división entera: N / 3.
+Estructura del archivo: Recuerda declarar package ejercicio_tienda en la primera línea. Coloca todas las clases y traits arriba, y el @main def abajo del todo.
+Este ejercicio te llevará un rato escribirlo y debugearlo, pero cuando veas el recibo imprimirse con los descuentos aplicados de forma dinámica tras haber interactuado con la consola, ¡la satisfacción va a ser enorme!
+¿Te animas a empezar a picar el código? Si te encallas en alguna parte (como la lógica del 3x2 o la actualización del carrito), escríbeme y lo resolvemos juntos paso a paso.

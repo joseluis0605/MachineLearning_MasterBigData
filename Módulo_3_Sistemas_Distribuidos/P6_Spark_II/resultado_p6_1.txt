@@ -1,0 +1,69 @@
+version spark 3.5.7
++--------+--------------------+---------------------+---------------+-------------+----------+------------------+------------+------------+------------+-----------+-----+-------+----------+------------+---------------------+------------+
+|VendorID|tpep_pickup_datetime|tpep_dropoff_datetime|passenger_count|trip_distance|RatecodeID|store_and_fwd_flag|PULocationID|DOLocationID|payment_type|fare_amount|extra|mta_tax|tip_amount|tolls_amount|improvement_surcharge|total_amount|
++--------+--------------------+---------------------+---------------+-------------+----------+------------------+------------+------------+------------+-----------+-----+-------+----------+------------+---------------------+------------+
+|       1| 2018-01-01 00:21:05|  2018-01-01 00:24:23|              1|          0.5|         1|                 N|          41|          24|           2|        4.5|  0.5|    0.5|       0.0|         0.0|                  0.3|         5.8|
+|       1| 2018-01-01 00:44:55|  2018-01-01 01:03:05|              1|          2.7|         1|                 N|         239|         140|           2|       14.0|  0.5|    0.5|       0.0|         0.0|                  0.3|        15.3|
++--------+--------------------+---------------------+---------------+-------------+----------+------------------+------------+------------+------------+-----------+-----+-------+----------+------------+---------------------+------------+
+only showing top 2 rows
+
+root
+ |-- VendorID: integer (nullable = true)
+ |-- tpep_pickup_datetime: timestamp (nullable = true)
+ |-- tpep_dropoff_datetime: timestamp (nullable = true)
+ |-- passenger_count: integer (nullable = true)
+ |-- trip_distance: double (nullable = true)
+ |-- RatecodeID: integer (nullable = true)
+ |-- store_and_fwd_flag: string (nullable = true)
+ |-- PULocationID: integer (nullable = true)
+ |-- DOLocationID: integer (nullable = true)
+ |-- payment_type: integer (nullable = true)
+ |-- fare_amount: double (nullable = true)
+ |-- extra: double (nullable = true)
+ |-- mta_tax: double (nullable = true)
+ |-- tip_amount: double (nullable = true)
+ |-- tolls_amount: double (nullable = true)
+ |-- improvement_surcharge: double (nullable = true)
+ |-- total_amount: double (nullable = true)
+
+Numero de registros: 8759874
+numero de columnas: 17
+Numero de registros: 8759874
+numero de columnas: 5
+Velocidad media: 14.383634683827097 km/h
+Horas con más tráfico:
++----+------+
+|hour| count|
++----+------+
+|  18|575620|
+|  19|543220|
+|  17|517813|
+|  15|490778|
+|  20|481651|
+|  14|479230|
+|  21|475095|
+|  16|463970|
+|  13|449496|
+|  12|447079|
+|  22|439469|
+|   9|420037|
+|  11|418576|
+|   8|418287|
+|  10|405824|
+|  23|342911|
+|   7|335646|
+|   0|259305|
+|   6|196989|
+|   1|188646|
++----+------+
+only showing top 20 rows
+
+Histograma de propinas:
+('0-1', 3133904)
+('1-2', 2604226)
+('2-5', 2392854)
+('5-10', 449716)
+('10-20', 171218)
+('20-50', 7220)
+Estudio de escalabilidad:
+Tiempo total (seg): 197.35251331329346

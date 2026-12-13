@@ -1,0 +1,8 @@
+Ejercicio 1: El Validador de Descuentos (Variables y Funciones)
+
+Crea una función llamada calcularPrecioFinal que reciba el precio de un producto (Double) y el tipo de cliente (String).
+Si el cliente es "VIP", aplica un 20% de descuento.
+Si el cliente es "MIEMBRO", aplica un 10% de descuento.
+Para cualquier otro tipo de cliente, no hay descuento.
+Restricción: El if-else debe usarse como una expresión para asignar el descuento a una variable inmutable (val)
+antes de calcular el total.

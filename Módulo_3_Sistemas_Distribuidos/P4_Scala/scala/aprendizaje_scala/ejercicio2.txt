@@ -1,0 +1,8 @@
+Ejercicio 2: El Filtro de Palabras (Colecciones)
+Dada la siguiente lista de lenguajes de programación:
+Scala
+val lenguajes = List("Scala", "Java", "Python", "C", "Go", "Kotlin", "Ruby")
+Usa los métodos de colecciones que aprendimos para:
+Filtrar la lista y quedarte solo con los lenguajes que tengan más de 4 letras.
+Convertir esos lenguajes filtrados a mayúsculas.
+Reto Pro: Intenta encadenar ambas operaciones en una sola línea de código usando operadores funcionales (.filter y .map).

@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "jugador": "ShadowMaster",
+    "equipo": "Titanes",
+    "puntos": 2500,
+    "victorias": 15,
+    "nivel": "Oro"
+  },
+  {
+    "id": 2,
+    "jugador": "UltraZen",
+    "equipo": "Fénix",
+    "puntos": 1800,
+    "victorias": 10,
+    "nivel": "Plata"
+  },
+  {
+    "id": 3,
+    "jugador": "CyberKnight",
+    "equipo": "Titanes",
+    "puntos": 3200,
+    "victorias": 22,
+    "nivel": "Diamante"
+  },
+  {
+    "id": 4,
+    "jugador": "PixelQueen",
+    "equipo": "Dragones",
+    "puntos": 1500,
+    "victorias": 8,
+    "nivel": "Plata"
+  },
+  {
+    "id": 5,
+    "jugador": "GamerPro_99",
+    "equipo": "Fénix",
+    "puntos": 2100,
+    "victorias": 12,
+    "nivel": "Oro"
+  }
+]
